@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contacto — Conquer Academia</title>
+<meta name="description" content="Conquer Academia — formación práctica en desarrollo web.">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="container header-inner">
+    <div class="logo-row">
+      <a href="index.html"><img src="images/logo.png" alt="Conquer Academia"></a>
+    </div>
+
+    <button class="nav-toggle" aria-label="Abrir menú">☰</button>
+
+    <nav class="main-nav" aria-label="Menú principal">
+      <ul>
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">Quiénes somos</a></li>
+        <li><a href="courses.html">Cursos</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="register.html">Registro</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="contact.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+
+<section class="container">
+  <h1>Contacto</h1>
+  <p class="card-meta">Escríbenos o visítanos en nuestra sede.</p>
+
+  <div class="map-container" aria-hidden="false">
+    <iframe 
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3123.181818180!2d-3.70379!3d40.4167752!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd4229978f1c6e9%3A0x1234567890abcdef!2sMadrid!5e0!3m2!1ses!2ses!4v0000000000000" 
+      width="100%" height="380" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+  </div>
+
+  <form>
+    <div class="form-row">
+      <div class="form-group"><label for="name">Nombre</label><input id="name" type="text" required></div>
+      <div class="form-group"><label for="email">Email</label><input id="email" type="email" required></div>
+    </div>
+
+    <div class="form-group"><label for="subject">Motivo</label><select id="subject"><option>Información cursos</option><option>Soporte</option><option>Otro</option></select></div>
+
+    <div class="form-group"><label for="message">Mensaje</label><textarea id="message"></textarea></div>
+
+    <div class="form-actions"><button class="btn" type="submit">Enviar</button></div>
+  </form>
+</section>
+
+
+<footer class="footer">
+  <div class="container">
+    <small>© 2025 Conquer Academia · Formación práctica para desarrolladores</small>
+    <div class="center" style="margin-top:8px"><a class="kicker" href="contact.html">Contáctanos</a></div>
+  </div>
+</footer>
+<script src="js/main.js"></script>
+
+</body>
+</html>

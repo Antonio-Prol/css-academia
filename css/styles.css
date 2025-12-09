@@ -1,0 +1,93 @@
+
+/* PRO+ styles.css - modern, responsive, animations */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap');
+
+:root{
+  --bg:#f5f7fb;
+  --card:#ffffff;
+  --muted:#6b7280;
+  --text:#0b1220;
+  --accent1:#2563eb;
+  --accent2:#06b6d4;
+  --glass: rgba(255,255,255,0.6);
+  --radius:14px;
+  --container:1200px;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;font-family:'Inter',system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial;background:var(--bg);color:var(--text);-webkit-font-smoothing:antialiased}
+
+.container{width:90%;max-width:var(--container);margin:0 auto;padding:40px 0}
+
+/* HEADER */
+.header {
+  position:sticky;top:12px;z-index:60;
+  background:linear-gradient(180deg, rgba(255,255,255,0.85), rgba(255,255,255,0.65));
+  backdrop-filter: blur(6px);
+  border-radius:12px;
+  margin:8px;
+  box-shadow: 0 6px 22px rgba(15,23,42,0.06);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;padding:12px 20px}
+.logo-row{display:flex;align-items:center;gap:12px}
+.logo-row img{height:44px}
+.main-nav ul{list-style:none;display:flex;gap:12px;margin:0;padding:0}
+.main-nav a{display:inline-block;padding:8px 12px;border-radius:10px;color:var(--text);text-decoration:none;font-weight:600}
+.main-nav a:hover{background:rgba(37,99,235,0.12);color:var(--accent1)}
+.main-nav a.active{background:linear-gradient(90deg,var(--accent1),var(--accent2));color:white;box-shadow:0 8px 24px rgba(37,99,235,0.16)}
+
+/* MOBILE NAV */
+.nav-toggle{display:none;background:none;border:0;font-size:22px}
+
+/* HERO */
+.hero{position:relative;border-radius:var(--radius);overflow:hidden;box-shadow:0 12px 40px rgba(2,6,23,0.08)}
+.hero-img{width:100%;height:480px;object-fit:cover;display:block;filter:contrast(1.02)}
+.hero-overlay{position:absolute;left:0;top:0;width:100%;height:100%;background:linear-gradient(180deg, rgba(5,8,20,0.15), rgba(2,6,23,0.40));display:flex;align-items:flex-end;padding:40px}
+.hero-copy{color:white;max-width:640px}
+.hero-copy h1{font-size:clamp(28px,4vw,44px);line-height:1.02;margin:0 0 12px;font-weight:800}
+.hero-copy p{margin:0 0 18px;color:rgba(255,255,255,0.92);font-size:1.05rem}
+.hero-cta{display:flex;gap:12px}
+
+/* GRID CARDS */
+.grid{display:grid;gap:24px}
+.grid-3{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.card{background:var(--card);border-radius:12px;overflow:hidden;box-shadow:0 10px 30px rgba(2,6,23,0.06);transition:transform .28s cubic-bezier(.2,.9,.3,1),box-shadow .28s}
+.card:hover{transform:translateY(-8px);box-shadow:0 20px 40px rgba(2,6,23,0.12)}
+.card img{width:100%;height:180px;object-fit:cover;display:block}
+.card-body{padding:18px}
+.card-title{font-weight:700;margin-bottom:8px}
+.card-meta{font-size:0.9rem;color:var(--muted);margin-bottom:12px}
+
+/* TEAM */
+.team-grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(180px,1fr))}
+.team-member{text-align:center;padding:16px;background:linear-gradient(180deg,#fff,#fbfdff);border-radius:12px;box-shadow:0 8px 22px rgba(2,6,23,0.06)}
+
+/* FORMS */
+form{max-width:720px;margin:24px auto;background:var(--card);padding:22px;border-radius:12px;box-shadow:0 12px 30px rgba(2,6,23,0.06)}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.form-group{display:flex;flex-direction:column;margin-bottom:12px}
+label{font-weight:600;margin-bottom:6px}
+input[type="text"],input[type="email"],input[type="password"],input[type="url"],input[type="date"],select,textarea{padding:12px;border-radius:10px;border:1px solid #e6e9ef;background:#fff;font-size:1rem}
+textarea{min-height:140px;resize:vertical}
+.form-actions{display:flex;gap:12px;align-items:center;justify-content:flex-end;margin-top:8px}
+
+/* MAP */
+.map-container{border-radius:12px;overflow:hidden;box-shadow:0 10px 30px rgba(2,6,23,0.06);margin-bottom:18px}
+
+/* FOOTER */
+.footer{margin-top:40px;background:#081023;color:#9fb6ff;padding:28px;border-radius:12px}
+.footer small{display:block;margin-bottom:8px;opacity:0.9}
+
+/* UTIL */
+.kicker{display:inline-block;background:linear-gradient(90deg,var(--accent1),var(--accent2));color:white;padding:6px 10px;border-radius:999px;font-weight:700;font-size:.85rem;margin-bottom:8px}
+.center{text-align:center}
+
+/* RESPONSIVE */
+@media (max-width:900px){
+  .hero-img{height:340px}
+  .hero-overlay{padding:20px}
+  .form-row{grid-template-columns:1fr}
+  .main-nav ul{display:none}
+  .nav-toggle{display:block}
+  .header-inner{gap:12px}
+}

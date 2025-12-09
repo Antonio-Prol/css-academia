@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Registro — Conquer Academia</title>
+<meta name="description" content="Conquer Academia — formación práctica en desarrollo web.">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="container header-inner">
+    <div class="logo-row">
+      <a href="index.html"><img src="images/logo.png" alt="Conquer Academia"></a>
+    </div>
+
+    <button class="nav-toggle" aria-label="Abrir menú">☰</button>
+
+    <nav class="main-nav" aria-label="Menú principal">
+      <ul>
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">Quiénes somos</a></li>
+        <li><a href="courses.html">Cursos</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="register.html">Registro</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="contact.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+
+<section class="container">
+  <h1>Registro</h1>
+  <form>
+    <div class="form-row">
+      <div class="form-group"><label for="fullname">Nombre completo</label><input id="fullname" type="text" required></div>
+      <div class="form-group"><label for="birth">Fecha de nacimiento</label><input id="birth" type="date" required></div>
+    </div>
+
+    <div class="form-row">
+      <div class="form-group"><label for="r-email">Email</label><input id="r-email" type="email" required></div>
+      <div class="form-group"><label for="r-web">Página web</label><input id="r-web" type="url"></div>
+    </div>
+
+    <div class="form-group"><label for="address">Dirección</label><input id="address" type="text"></div>
+    <div class="form-group"><label for="photo">Foto (opcional)</label><input id="photo" type="file" accept="image/*"></div>
+    <div class="form-group"><label for="bio">Biografía</label><textarea id="bio"></textarea></div>
+
+    <div class="form-actions"><button class="btn" type="submit">Crear cuenta</button></div>
+  </form>
+</section>
+
+
+<footer class="footer">
+  <div class="container">
+    <small>© 2025 Conquer Academia · Formación práctica para desarrolladores</small>
+    <div class="center" style="margin-top:8px"><a class="kicker" href="contact.html">Contáctanos</a></div>
+  </div>
+</footer>
+<script src="js/main.js"></script>
+
+</body>
+</html>
